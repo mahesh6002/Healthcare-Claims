@@ -1,0 +1,39 @@
+CLINICAL ADMISSION NOTE & MEDICAL CLAIM RECORD
+CLAIM ID: CLM-889104-A
+DATE OF SERVICE: May 18, 2026
+PATIENT: Johnathan Doe
+DOB: April 12, 1975
+PROVIDER: Mercy General Hospital, Dr. Elizabeth Vance, MD
+
+CHIEF COMPLAINT:
+Patient presents with progressive shortness of breath (dyspnea), productive cough with rust-colored sputum, and subjective fever with chills for the past 3 days.
+
+HISTORY OF PRESENT ILLNESS:
+The patient is a 51-year-old male with a history of mild asthma who reports sudden onset of fever up to 101.8°F, pleuritic chest pain on the right side, and fatigue. The cough is persistent and productive. Over-the-counter antipyretics provided temporary relief of fever, but the patient reports increasing difficulty breathing upon exertion.
+
+PHYSICAL EXAMINATION:
+- Vital Signs: BP: 128/82 mmHg, HR: 94 bpm, Temp: 101.2°F (tympanic), RR: 22 breaths/min.
+- SpO2: 91% on room air, improving to 96% on 2L nasal cannula.
+- Respiratory: Auscultation reveals decreased breath sounds and bronchial breathing over the right lower lung field, accompanied by inspiratory crackles (crepitations).
+- Cardiovascular: Regular rate and rhythm, normal S1 and S2. No murmurs.
+
+DIAGNOSTIC WORKUP & LABS:
+1. Chest X-Ray (CXR): PA and lateral views show a dense airspace consolidation in the right lower lobe with minor pleural effusion, highly indicative of acute lobar pneumonia.
+2. Complete Blood Count (CBC): Leukocytosis observed with WBC of 14,800/mcL and a left shift (82% neutrophils).
+3. Sputum Culture: Sample obtained and sent to microbiology.
+4. COVID-19 / Influenza A&B PCR: Negative.
+
+IMPRESSION & ASSESSMENT:
+Acute right lower lobe community-acquired pneumonia (CAP), likely bacterial. Acute hypoxemic respiratory failure due to pneumonia. Mild asthma, currently stable.
+
+TREATMENT PLAN:
+1. Admit to medical observation unit.
+2. Initiate intravenous antibiotics: Ceftriaxone 1g IV every 24 hours, plus Azithromycin 500mg IV daily.
+3. Continuous pulse oximetry; maintain oxygen supplementation via nasal cannula at 2L/min to target SpO2 > 93%.
+4. Bronchodilator therapy: Albuterol nebulizer 2.5mg PRN every 4 hours for asthmatic wheezing.
+5. Repeat chest X-ray in 24 hours if no clinical improvement.
+
+PROPOSED CODES FOR BILLING:
+1. J18.9 - Pneumonia, unspecified organism (Community-Acquired Pneumonia)
+2. J96.01 - Acute respiratory failure with hypoxia
+3. J45.909 - Unspecified asthma, uncomplicated

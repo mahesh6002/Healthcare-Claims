@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Base */
+  --bg-primary:     #0A0B0E;   /* Near-black background */
+  --bg-secondary:   #111318;   /* Card backgrounds */
+  --bg-tertiary:    #1A1D24;   /* Input backgrounds, hover states */
+  --bg-elevated:    #1F2330;   /* Elevated cards, modals */
+
+  /* Borders */
+  --border-subtle:  #1E2130;   /* Subtle dividers */
+  --border-default: #252A38;   /* Default borders */
+  --border-strong:  #363D52;   /* Emphasized borders */
+
+  /* Text */
+  --text-primary:   #E8EAF0;   /* Primary content */
+  --text-secondary: #8B92A8;   /* Secondary content, labels */
+  --text-tertiary:  #545B72;   /* Placeholders, disabled */
+  --text-inverse:   #0A0B0E;   /* Text on light backgrounds */
+
+  /* Brand */
+  --accent-primary: #4F8EF7;   /* Primary actions, links */
+  --accent-hover:   #6BA3F9;   /* Hover state */
+  --accent-subtle:  #1A2847;   /* Subtle accent backgrounds */
+
+  /* Semantic */
+  --success:        #34C97B;   /* High confidence, pass */
+  --success-subtle: #0D2E1E;   /* Success background */
+  --warning:        #F5A623;   /* Medium confidence */
+  --warning-subtle: #2B1F0A;   /* Warning background */
+  --danger:         #F05252;   /* Human review required, errors */
+  --danger-subtle:  #2A0F0F;   /* Danger background */
+  --info:           #4F8EF7;   /* Informational */
+  --info-subtle:    #0F1E3A;   /* Info background */
+
+  /* Special */
+  --code-bg:        #141820;   /* Code/ICD code backgrounds */
+  --glow-accent:    rgba(79, 142, 247, 0.15);  /* Glow effects */
+  --glow-success:   rgba(52, 201, 123, 0.12);  /* Success glow */
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom styles for components */
+.shimmer-bg {
+  background: linear-gradient(
+    90deg,
+    var(--bg-tertiary) 25%,
+    var(--bg-elevated) 50%,
+    var(--bg-tertiary) 75%
+  );
+  background-size: 200% 100%;
+}
