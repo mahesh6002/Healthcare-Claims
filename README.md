@@ -1,8 +1,8 @@
-# ClaimIQ Backend
+# Healthcare-Claims Backend
 
-ClaimIQ Backend — ICD-10 coding pipeline.
+Healthcare-Claims Backend — ICD-10 coding pipeline.
 
-ClaimIQ reads medical claim documents and suggests ICD-10 diagnosis codes. It retrieves relevant context from a vector store before passing notes to an LLM, which reduces hallucination on medical terminology. The retrieval and coding workflow is managed by a multi-step agentic graph with automated validation and confidence scoring.
+Healthcare-Claims reads medical claim documents and suggests ICD-10 diagnosis codes. It retrieves relevant context from a vector store before passing notes to an LLM, which reduces hallucination on medical terminology. The retrieval and coding workflow is managed by a multi-step agentic graph with automated validation and confidence scoring.
 
 ## Architecture
 
